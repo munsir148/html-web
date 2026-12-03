@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; text-align: center; background-color: lightgray; }
+h1 { color: darkblue; }
+.para1 { color: red; background-color: yellow; padding: 15px; }
+.para2 { color: blue; background-color: lightgreen; padding: 15px; }
+.para3 { color: white; background-color: darkblue; padding: 15px; }
+.para4 { color: purple; background-color: pink; padding: 15px; }
